@@ -44,13 +44,7 @@ computational thinking, and software development principles.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ClaireBenjamin&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&rank_icon=github" width="48%" alt="GitHub Statistics" />
-
 <img src="https://streak-stats.demolab.com?user=ClaireBenjamin&theme=github-dark-blue&hide_border=true" width="48%" alt="GitHub Streak" />
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ClaireBenjamin&layout=compact&theme=github_dark&hide_border=true&langs_count=8" width="45%" alt="Most Used Languages" />
 
 </div>
 
@@ -188,16 +182,6 @@ practical software development.
 | Web Technologies | Responsive design and application development |
 | Discrete Mathematics | Logical reasoning and mathematical foundations |
 | Computer Systems | Fundamental computing and system concepts |
-
----
-
-## GitHub Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ClaireBenjamin&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub Contribution Graph" />
-
-</div>
 
 ---
 
