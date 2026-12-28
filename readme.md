@@ -48,7 +48,6 @@ computational thinking, and software development principles.
 
 </div>
 ---
-
 ## Technical Interests & Core Competencies
 
 ```text
