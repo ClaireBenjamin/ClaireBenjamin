@@ -2,7 +2,7 @@
 
 <img src="https://github.com/ClaireBenjamin.png" width="140" alt="Profile Picture" />
 
-# Atika
+# ClaireBenjamin
 
 ### Computer Science • Web Development • Software Engineering
 
