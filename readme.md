@@ -47,6 +47,7 @@ computational thinking, and software development principles.
 <img src="https://streak-stats.demolab.com?user=ClaireBenjamin&theme=github-dark-blue&hide_border=true" width="60%" alt="GitHub Streak" />
 
 </div>
+---
 
 ## Technical Interests & Core Competencies
 
